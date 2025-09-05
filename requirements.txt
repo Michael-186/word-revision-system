@@ -1,0 +1,17 @@
+# Word修订追踪与批注系统依赖
+
+# 核心依赖
+python-docx>=0.8.11
+lxml>=4.9.0
+
+# 可选增强依赖
+typing-extensions>=4.0.0
+dataclasses>=0.6;python_version<"3.7"
+
+# 开发依赖 (可选)
+pytest>=7.0.0
+black>=22.0.0
+mypy>=1.0.0
+
+# 日志和调试
+colorlog>=6.0.0
